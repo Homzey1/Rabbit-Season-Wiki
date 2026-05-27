@@ -200,9 +200,9 @@
         "subdir": "plugin"
       },
       "resolved": "https://github.com/saberzero1/quartz-themes.git",
-      "commit": "b82021d7866c11353a0cc55b75ac3198d988d7d7",
+      "commit": "0da7355c49aa68cb375726913f41c64ac1f11733",
       "subdir": "plugin",
-      "installedAt": "2026-05-26T05:16:16.470Z"
+      "installedAt": "2026-05-27T03:45:01.526Z"
     },
     "reader-mode": {
       "source": "github:quartz-community/reader-mode",
